@@ -1,0 +1,24 @@
+# Virtual environment
+telco-churn-env/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Processed data (reproducible via scripts)
+data/processed/
+
+# Model artifacts
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+.s3_bucket.txt

@@ -1,0 +1,36 @@
+sagemaker.config INFO - Not applying SDK defaults from location: /Library/Application Support/sagemaker/config.yaml
+sagemaker.config INFO - Not applying SDK defaults from location: /Users/HP/Library/Application Support/sagemaker/config.yaml
+INFO:sagemaker:Creating training-job with name: sagemaker-xgboost-2026-03-19-13-15-50-563
+S3 Data Bucket: telco-churn-ml-data-0b786c6a
+Role ARN:       role/SageMaker-Local-ExecutionRole (Account ID hidden)
+Train channel:  s3://telco-churn-ml-data-0b786c6a/data/processed/
+Output channel: s3://telco-churn-ml-data-0b786c6a/models/
+Estimator defined (ml.m5.xlarge).
+Starting Cloud Training Job...
+2026-03-19 13:15:56 Starting - Starting the training job╭─ Traceback (most recent call last)─╮
+│ /Users/HP/Desktop/Projects/telco-c │
+│ ustomer-churn/notebooks/04_aws_sag │
+│ emaker_training.py:70 in <module>  │
+│                                    │
+│   67                               │
+│   68                               │
+│   69 # Extract the exact S3 URI of │
+│ ❱ 70 model_uri = aws_xgb.model_dat │
+│   71 print(f"Model saved in S3 at: │
+│   72                               │
+│   73 import tarfile                │
+│                                    │
+│ /Users/HP/Desktop/Projects/telco-c │
+│ ustomer-churn/telco-churn-env/lib/ │
+│ python3.14/site-packages/sagemaker │
+│ /estimator.py:1945 in model_data   │
+│                                    │
+│   1942 │   │   │   job_details = s │
+│   1943 │   │   │   │   TrainingJob │
+│   1944 │   │   │   )               │
+│ ❱ 1945 │   │   │   model_uri = job │
+│   1946 │   │   │   compression_typ │
+│   1947 │   │   │   │   "Compressio │
+│   1948 │   │   │   )               │
+╰────────────────────────────────────╯
+KeyError: 'ModelArtifacts'
