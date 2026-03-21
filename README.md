@@ -4,7 +4,7 @@ Predicting customer churn for a telecommunications company using machine learnin
 
 ## Dataset
 
-IBM Telco Customer Churn dataset - 7,043 customers with 21 initial features covering demographics, account info, and service subscriptions. 
+Telco Customer Churn dataset ([check out the dataset on Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn/)) - 7,043 customers with 21 initial features covering demographics, account info, and service subscriptions. 
 
 Through advanced feature engineering, the dataset has been expanded to 44 high-signal features including custom personas like `IsHighRisk`, `LongTermLoyalty`, and continuous ratios like `PriceSensitivity`.
 
@@ -81,6 +81,6 @@ Instead of an arbitrary 0.5 threshold, we use the F1-optimized threshold (0.45) 
 
 ## Tech Stack
 
-- **Data Engineering**: pandas, numpy, scikit-learn, imbalanced-learn
+- **Data Engineering**: pandas, numpy, scikit-learn, imbalanced-learn, matplotlib, seaborn
 - **Modeling**: XGBoost, LightGBM, CatBoost
 - **Cloud Infrastructure**: AWS SageMaker, Amazon S3, boto3
